@@ -69,13 +69,9 @@
 
 ---
 
-## In the Lab (Private / WIP)
+## In the Lab
 
-| Project | Stack | Description | Status |
-|---|---|---|---|
-| **`StashCrate`** | C# | Refresh old MP3s and seamlessly package &amp; send them to Android | Private |
-| **`TurnBasedRPG`** | Kotlin | Turn-based RPG format &amp; engine template for Android | Private |
-| **`Life-RPG`** | Kotlin | Android RPG companion project | Private |
+*Nothing in the lab right now — check back soon.*
 
 ---
 
