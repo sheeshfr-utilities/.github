@@ -17,8 +17,8 @@
         </a>
         <h3><a href="https://github.com/sheeshfr-utilities/Switch2ProConnect">Switch 2 Pro Connect</a></h3>
         <p>
-          <img src="https://img.shields.io/badge/Python-3572A5?style=flat-square" alt="Python" />
-          <img src="https://img.shields.io/badge/GPL--3.0-blue?style=flat-square" alt="GPL-3.0" />
+          <img src="https://raw.githubusercontent.com/sheeshfr-utilities/.github/main/profile/badges/lang-python.svg" alt="Python" />
+          <img src="https://raw.githubusercontent.com/sheeshfr-utilities/.github/main/profile/badges/license-gpl3.svg" alt="GPL-3.0" />
         </p>
       </div>
       <p>Dedicated Switch 2 Pro Controller companion for Windows &amp; Linux focused on instant GL/GR back-paddle remapping, gyro/rumble support, and automatic per-game profiles.</p>
@@ -30,8 +30,8 @@
         </a>
         <h3><a href="https://github.com/sheeshfr-utilities/Macro_BBQ">Macro BBQ</a></h3>
         <p>
-          <img src="https://img.shields.io/badge/C%23-178600?style=flat-square" alt="C#" />
-          <img src="https://img.shields.io/badge/GPL--3.0-blue?style=flat-square" alt="GPL-3.0" />
+          <img src="https://raw.githubusercontent.com/sheeshfr-utilities/.github/main/profile/badges/lang-csharp.svg" alt="C#" />
+          <img src="https://raw.githubusercontent.com/sheeshfr-utilities/.github/main/profile/badges/license-gpl3.svg" alt="GPL-3.0" />
         </p>
       </div>
       <p>Clean, high-speed auto-clicker with 1-click hotkey binding, exact millisecond interval control, Toggle/Hold modes, and a secondary modifier trigger slot.</p>
@@ -45,8 +45,8 @@
         </a>
         <h3><a href="https://github.com/sheeshfr-utilities/Easy-1000hz-GCC">Easy 1000Hz GCC</a></h3>
         <p>
-          <img src="https://img.shields.io/badge/C%23-178600?style=flat-square" alt="C#" />
-          <img src="https://img.shields.io/badge/GPL--3.0-blue?style=flat-square" alt="GPL-3.0" />
+          <img src="https://raw.githubusercontent.com/sheeshfr-utilities/.github/main/profile/badges/lang-csharp.svg" alt="C#" />
+          <img src="https://raw.githubusercontent.com/sheeshfr-utilities/.github/main/profile/badges/license-gpl3.svg" alt="GPL-3.0" />
         </p>
       </div>
       <p>1-click plug-and-play tool that overclocks GameCube controller adapters (Nintendo, Mayflash, The Orca) to 1000Hz (1ms) on Windows 10/11 without disabling security features.</p>
@@ -58,8 +58,8 @@
         </a>
         <h3><a href="https://github.com/sheeshfr-utilities/AZ-5_Button">AZ-5 Button</a></h3>
         <p>
-          <img src="https://img.shields.io/badge/C%23-178600?style=flat-square" alt="C#" />
-          <img src="https://img.shields.io/badge/GPL--3.0-blue?style=flat-square" alt="GPL-3.0" />
+          <img src="https://raw.githubusercontent.com/sheeshfr-utilities/.github/main/profile/badges/lang-csharp.svg" alt="C#" />
+          <img src="https://raw.githubusercontent.com/sheeshfr-utilities/.github/main/profile/badges/license-gpl3.svg" alt="GPL-3.0" />
         </p>
       </div>
       <p>Portable, retro-styled emergency SCRAM quick launcher for buried folders, scripts, and <code>.exe</code> targets with smart Windows/Linux cross-environment path translation.</p>
